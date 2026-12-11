@@ -162,7 +162,7 @@ As a check that the tests can fail, changing one S-box byte or the `xtime` reduc
 
 | Member | Contribution |
 | --- | --- |
-| Person A: [add your name] | AES-256 engine (`src/aes.asm`), the S-box and round-constant tables, AES test suite |
+| Person A: Kayden Java | AES-256 engine (`src/aes.asm`), the S-box and round-constant tables, AES test suite |
 | Person B: Johann Avenido | Demo program and interface (`src/main.asm`, `src/util.asm`, `src/data.asm` layout), wipe test, joining script and label checker |
 
 ## Sources and acknowledgements
