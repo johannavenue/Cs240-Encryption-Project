@@ -10,7 +10,7 @@ Sensitive data is most exposed while it sits in memory as readable text. This pr
 
 The project has two parts:
 
-- **Encryption engine** (Person A): a from-scratch AES-256 implementation in MIPS assembly.
+- **Encryption engine** (Person A, Kayden Java): a from-scratch AES-256 implementation in MIPS assembly.
 - **Interface** (Person B, Johann Avenido): the program that reads the message, shows it in memory, waits, calls the engine, stores the ciphertext and wipes the plaintext.
 
 **Status:** the Final Project I prototype is complete and tested. The full password vault from the specification (CTR mode for longer messages, master-password unlock, add/view/delete entries, auto-lock, memory-view mode) is planned and not yet built.
