@@ -1,0 +1,19 @@
+=== AES tests (Person A) ===
+[edge] xtime on 0x00, 0x01, 0x57, 0xae, 0x80, 0xff: PASS
+[normal] AES-128 FIPS-197 C.1: PASS
+[normal] AES-256 FIPS-197 C.3: PASS
+[edge] AES-128 all-zero key, all-zero plaintext: PASS
+[edge] AES-256 all-zero key, all-zero plaintext: PASS
+[edge] AES-256 all-0xff key, all-0xff plaintext: PASS
+[edge] AES-256 sequential key, all-zero plaintext: PASS
+[edge] AES-256 plaintext differs from C.3 by one bit: PASS
+[normal] AES-256 random key and plaintext #1: PASS
+[normal] AES-256 random key and plaintext #2: PASS
+[normal] AES-128 random key and plaintext: PASS
+[edge] AES-128 re-key right after AES-256 (round count switches back): PASS
+[normal] AES-256 last round key matches reference key schedule: PASS
+[edge] same block encrypted twice gives same ciphertext: PASS
+[edge] state and round keys at unaligned (odd) addresses: PASS
+[edge] s-registers and sp preserved: PASS
+Passed 16 of 16 tests
+ALL TESTS PASSED
